@@ -1,0 +1,28 @@
+#! 
+:ivl_version "14.0 (devel)" "(s20260301-1375-gdf626f7be-dirty)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\Users\MEETSI~1\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\system.vpi";
+:vpi_module "C:\Users\MEETSI~1\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\Users\MEETSI~1\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\Users\MEETSI~1\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\Users\MEETSI~1\DOWNLO~1\OSS-CA~1\OSS-CA~1\lib\ivl\va_math.vpi";
+S_000001b361896880 .scope module, "half_adder" "half_adder" 2 1;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "A";
+    .port_info 1 /INPUT 1 "B";
+    .port_info 2 /OUTPUT 1 "Sum";
+    .port_info 3 /OUTPUT 1 "Carry";
+o000001b3618cafa8 .functor BUFZ 1, c4<z>; HiZ drive
+o000001b3618cafd8 .functor BUFZ 1, c4<z>; HiZ drive
+L_000001b361896cf0 .functor XOR 1, o000001b3618cafa8, o000001b3618cafd8, C4<0>, C4<0>;
+L_000001b361877080 .functor AND 1, o000001b3618cafa8, o000001b3618cafd8, C4<1>, C4<1>;
+v000001b361876fd0_0 .net "A", o000001b3618cafa8;  0 drivers
+v000001b361896ae0_0 .net "B", o000001b3618cafd8;  0 drivers
+v000001b361896b90_0 .net "Carry", L_000001b361877080;  1 drivers
+v000001b361896c40_0 .net "Sum", L_000001b361896cf0;  1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "rtl/half_adder.v";
