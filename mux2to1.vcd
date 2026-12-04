@@ -1,0 +1,78 @@
+$date
+	Sat Dec 05 02:28:54 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module mux2to1_tb $end
+$var wire 1 ! Y $end
+$var reg 1 " A $end
+$var reg 1 # B $end
+$var reg 1 $ S $end
+$var integer 32 % errors [31:0] $end
+$var integer 32 & tests [31:0] $end
+$scope module uut $end
+$var wire 1 " A $end
+$var wire 1 # B $end
+$var wire 1 $ S $end
+$var wire 1 ! Y $end
+$upscope $end
+$scope task check_result $end
+$var reg 1 ' expected $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x'
+b0 &
+b0 %
+0$
+0#
+0"
+0!
+$end
+#10000
+1#
+b1 &
+0'
+#20000
+1!
+0#
+1"
+b10 &
+#30000
+1#
+b11 &
+1'
+#40000
+0!
+0#
+0"
+1$
+b100 &
+#50000
+1!
+1#
+b101 &
+0'
+#60000
+0!
+0#
+1"
+b110 &
+1'
+#70000
+1!
+1#
+b111 &
+0'
+#80000
+b1000 &
+1'
