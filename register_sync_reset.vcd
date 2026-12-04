@@ -1,0 +1,96 @@
+$date
+	Sat Dec 05 03:32:41 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module register_sync_reset_tb $end
+$var wire 1 ! Q $end
+$var reg 1 " D $end
+$var reg 1 # clk $end
+$var reg 1 $ enable $end
+$var reg 1 % reset $end
+$var integer 32 & failed_tests [31:0] $end
+$var integer 32 ' total_tests [31:0] $end
+$scope module DUT $end
+$var wire 1 " D $end
+$var wire 1 # clk $end
+$var wire 1 $ enable $end
+$var wire 1 % reset $end
+$var reg 1 ! Q $end
+$upscope $end
+$scope task check_result $end
+$var reg 1 ( expected_Q $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x(
+b0 '
+b0 &
+0%
+1$
+0#
+1"
+x!
+$end
+#5
+1!
+1(
+1#
+#6
+0$
+1%
+b1 '
+#10
+0#
+#15
+0!
+0(
+1#
+#16
+1$
+0%
+b10 '
+#20
+0#
+#25
+1!
+1(
+1#
+#26
+0"
+0$
+b11 '
+#30
+0#
+#35
+1#
+#36
+1"
+1$
+1%
+b100 '
+#40
+0#
+#45
+0!
+0(
+1#
+#46
+0"
+0%
+b101 '
+#50
+0#
+#55
+1#
+#56
+b110 '
