@@ -45,10 +45,10 @@ begin
 
         S5:
         begin
-            if (coin_valid && coin_5)
-                next_state = S10;
-            else if (coin_valid && coin_10)
-                next_state = S15;
+        if (coin_valid && coin_5)
+            next_state = S10;
+        else if (coin_valid && coin_10)
+            next_state = S0;
         end
 
         S10:
