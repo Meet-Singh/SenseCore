@@ -8,8 +8,11 @@ A parameterized INT8 AI accelerator with Verilog RTL implementation, Python-base
 **Branch of Study:** Electronics and Communication Engineering  
 **Work Progress Period:** 30 November – 6 December 2026
 
+<<<<<<< Updated upstream
 ---
 
+=======
+>>>>>>> Stashed changes
 ## About SenseCore
 
 SenseCore is a learning and development project focused on combining Artificial Intelligence, Machine Learning, Digital Electronics, and VLSI Design.
@@ -336,4 +339,8 @@ This progress period helped establish a strong foundation in Verilog HDL, digita
 
 The main focus moving forward is to integrate these individual components into a working neural network accelerator.
 
+<<<<<<< Updated upstream
 **SenseCore is being developed as a practical learning project to explore the connection between Artificial Intelligence and VLSI Design.**
+=======
+**SenseCore is being developed as a practical learning project to explore the connection between Artificial Intelligence and VLSI Design.**
+>>>>>>> Stashed changes
